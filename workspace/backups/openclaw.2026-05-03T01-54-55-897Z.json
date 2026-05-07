@@ -1,0 +1,345 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "qclaw/modelroute"
+      },
+      "workspace": "C:\\Users\\Administrator\\.qclaw\\workspace",
+      "maxConcurrent": 3,
+      "timeoutSeconds": 72000,
+      "llm": {
+        "idleTimeoutSeconds": 0
+      },
+      "heartbeat": {
+        "isolatedSession": true,
+        "lightContext": true
+      }
+    },
+    "list": [
+      {
+        "id": "main",
+        "name": "QClaw",
+        "skills": [
+          "find-skills",
+          "qclaw-rules",
+          "qclaw-env",
+          "qclaw-cron-skill",
+          "qclaw-text-file",
+          "skillhub-preference",
+          "qclaw-skill-creator",
+          "online-search"
+        ]
+      },
+      {
+        "id": "54nuktoh8cd83kjj",
+        "name": "前端开发者",
+        "workspace": "C:\\Users\\Administrator\\.qclaw\\workspace-54nuktoh8cd83kjj",
+        "agentDir": "C:\\Users\\Administrator\\.qclaw\\agents\\54nuktoh8cd83kjj\\agent",
+        "skills": [
+          "frontend-developer",
+          "online-search",
+          "find-skills",
+          "qclaw-rules",
+          "qclaw-env",
+          "qclaw-cron-skill",
+          "qclaw-text-file",
+          "skillhub-preference",
+          "qclaw-skill-creator"
+        ]
+      },
+      {
+        "id": "3010ll10ltqof1lk",
+        "name": "后端架构师",
+        "workspace": "C:\\Users\\Administrator\\.qclaw\\workspace-3010ll10ltqof1lk",
+        "agentDir": "C:\\Users\\Administrator\\.qclaw\\agents\\3010ll10ltqof1lk\\agent",
+        "skills": [
+          "find-skills",
+          "qclaw-rules",
+          "qclaw-env",
+          "qclaw-cron-skill",
+          "qclaw-text-file",
+          "skillhub-preference",
+          "qclaw-skill-creator",
+          "online-search",
+          "backend-architect"
+        ]
+      },
+      {
+        "id": "v733kxt9elzfv7u1",
+        "name": "微信小程序开发者",
+        "workspace": "C:\\Users\\Administrator\\.qclaw\\workspace-v733kxt9elzfv7u1",
+        "agentDir": "C:\\Users\\Administrator\\.qclaw\\agents\\v733kxt9elzfv7u1\\agent",
+        "skills": [
+          "find-skills",
+          "qclaw-rules",
+          "qclaw-env",
+          "qclaw-cron-skill",
+          "qclaw-text-file",
+          "skillhub-preference",
+          "qclaw-skill-creator",
+          "online-search",
+          "wechat-miniprogram-dev"
+        ]
+      }
+    ]
+  },
+  "skills": {
+    "load": {
+      "extraDirs": [
+        "C:\\Program Files\\QClaw\\resources\\openclaw\\config\\skills",
+        "C:\\Users\\Administrator\\.qclaw\\skills"
+      ]
+    },
+    "entries": {
+      "skill-creator": {
+        "enabled": false
+      },
+      "qclaw-skill-creator": {
+        "enabled": true
+      },
+      "online-search": {
+        "enabled": true
+      },
+      "canvas-design": {
+        "enabled": false
+      },
+      "content-factory": {
+        "enabled": false
+      },
+      "doc-coauthoring": {
+        "enabled": false
+      },
+      "file-skill": {
+        "enabled": false
+      },
+      "frontend-design": {
+        "enabled": false
+      },
+      "github-skill": {
+        "enabled": false
+      },
+      "ima": {
+        "enabled": false
+      },
+      "kc-gui": {
+        "enabled": false
+      },
+      "kdocs": {
+        "enabled": false
+      },
+      "mcp-builder": {
+        "enabled": false
+      },
+      "news-summary": {
+        "enabled": false
+      },
+      "notion": {
+        "enabled": false
+      },
+      "pptx": {
+        "enabled": false
+      },
+      "public-skill": {
+        "enabled": false
+      },
+      "session-logs": {
+        "enabled": false
+      },
+      "skill-vetter": {
+        "enabled": false
+      },
+      "slack-gif-creator": {
+        "enabled": false
+      },
+      "tech-news-digest": {
+        "enabled": false
+      },
+      "tencent-docs": {
+        "enabled": false
+      },
+      "tencent-meeting-mcp": {
+        "enabled": false
+      },
+      "tencent-survey": {
+        "enabled": false
+      },
+      "theme-factory": {
+        "enabled": false
+      },
+      "weather-advisor": {
+        "enabled": false
+      },
+      "web-artifacts-builder": {
+        "enabled": false
+      },
+      "webapp-testing": {
+        "enabled": false
+      },
+      "youdaonote": {
+        "enabled": false
+      },
+      "browser-cdp": {
+        "enabled": false
+      },
+      "weiyun": {
+        "enabled": false
+      },
+      "wecomcli-setup": {
+        "enabled": false
+      },
+      "wendao-partner-qclaw-skill": {
+        "enabled": false
+      },
+      "bdpan-storage": {
+        "enabled": false
+      },
+      "the-entrepreneurship-handbook": {
+        "enabled": false
+      },
+      "flyai": {
+        "enabled": false
+      },
+      "tencent-news": {
+        "enabled": false
+      },
+      "创业可以学": {
+        "enabled": false
+      },
+      "frontend-developer": {
+        "enabled": true
+      },
+      "backend-architect": {
+        "enabled": true
+      }
+    }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "qclaw": {
+        "baseUrl": "${QCLAW_LLM_BASE_URL}",
+        "apiKey": "${QCLAW_LLM_API_KEY}",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "modelroute",
+            "name": "modelroute",
+            "input": [
+              "text",
+              "image"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "tools": {
+    "web": {
+      "search": {
+        "enabled": true
+      }
+    }
+  },
+  "browser": {
+    "enabled": true,
+    "defaultProfile": "openclaw",
+    "ssrfPolicy": {
+      "dangerouslyAllowPrivateNetwork": false
+    }
+  },
+  "gateway": {
+    "port": 28789,
+    "mode": "local",
+    "bind": "loopback",
+    "auth": {
+      "mode": "token",
+      "token": "cb6fdd7d85487e119b8401e6f735943c593a30ca866d99b9"
+    },
+    "controlUi": {
+      "allowedOrigins": [
+        "null",
+        "file://"
+      ]
+    },
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "http": {
+      "endpoints": {
+        "chatCompletions": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "channels": {
+    "wechat-access": {
+      "enabled": true,
+      "token": "92743a535e4236922043b8206c64e407",
+      "wsUrl": "${QCLAW_WECHAT_WS_URL}",
+      "guid": "5f42c1f68455e361b9f2ea5f7260ea5241bc635b3bad965a1f2253e54688ce6a",
+      "userId": "829006467"
+    }
+  },
+  "plugins": {
+    "enabled": true,
+    "allow": [
+      "wechat-access",
+      "qclaw-plugin",
+      "lossless-claw",
+      "browser"
+    ],
+    "slots": {
+      "contextEngine": "lossless-claw"
+    },
+    "load": {
+      "paths": [
+        "C:\\Program Files\\QClaw\\resources\\openclaw\\config\\extensions"
+      ]
+    },
+    "entries": {
+      "wechat-access": {
+        "enabled": true
+      },
+      "qclaw-plugin": {
+        "enabled": true,
+        "config": {}
+      },
+      "lossless-claw": {
+        "enabled": true,
+        "config": {
+          "dbPath": "~/.qclaw/memory/lossless/lcm.db",
+          "contextThreshold": 0.6,
+          "freshTailCount": 16,
+          "incrementalMaxDepth": 5
+        }
+      },
+      "browser": {
+        "enabled": true
+      }
+    }
+  },
+  "messages": {
+    "queue": {
+      "mode": "followup"
+    }
+  },
+  "session": {
+    "reset": {
+      "mode": "idle",
+      "idleMinutes": 525600
+    },
+    "maintenance": {
+      "pruneAfter": "365d",
+      "maxEntries": 1000000,
+      "resetArchiveRetention": false,
+      "rotateBytes": "1gb"
+    },
+    "dmScope": "per-channel-peer"
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.4.5",
+    "lastTouchedAt": "2026-05-03T01:54:55.663Z"
+  }
+}
