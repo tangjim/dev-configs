@@ -1,0 +1,19 @@
+{
+  "sharedParams": {
+    "guid": "5f42c1f68455e361b9f2ea5f7260ea5241bc635b3bad965a1f2253e54688ce6a",
+    "appVersion": "0.2.15",
+    "appChannel": "5001",
+    "platform": "Qclaw_Win",
+    "sessionId": "089fc3f876f0051734aeaaa00e3344aa"
+  },
+  "authGatewayBaseUrl": "http://127.0.0.1:19000/proxy",
+  "cli": {
+    "nodeBinary": "C:\\Program Files\\QClaw\\resources\\node\\node.exe",
+    "openclawMjs": "C:\\Program Files\\QClaw\\resources\\openclaw\\node_modules\\openclaw\\openclaw.mjs",
+    "pid": 13524
+  },
+  "stateDir": "C:\\Users\\Administrator\\.qclaw",
+  "configPath": "C:\\Users\\Administrator\\.qclaw\\openclaw.json",
+  "port": 28789,
+  "platform": "win32"
+}

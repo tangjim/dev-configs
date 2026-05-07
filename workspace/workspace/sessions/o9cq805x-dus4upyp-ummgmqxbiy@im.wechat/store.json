@@ -1,0 +1,25 @@
+{
+  "id": "o9cq805x-dus4upyp-ummgmqxbiy@im.wechat",
+  "name": "Composer安装与系统总结",
+  "status": "active",
+  "createdAt": "2026-05-06T15:13:34.979Z",
+  "updatedAt": "2026-05-07T01:53:02.576Z",
+  "agents": [
+    {
+      "id": "agent_x50wprdo",
+      "name": "Main Agent",
+      "role": "assistant",
+      "status": "idle",
+      "createdAt": "2026-05-06T15:13:34.979Z",
+      "model": "unknown",
+      "systemPrompt": ""
+    }
+  ],
+  "summary": {
+    "id": "summary_z95jqixz",
+    "title": "Composer安装与系统总结",
+    "createdAt": "2026-05-06T15:13:34.979Z",
+    "file": "summary_z95jqixz.md"
+  },
+  "lastMessageCount": 22
+}

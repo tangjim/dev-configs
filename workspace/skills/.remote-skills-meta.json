@@ -1,0 +1,17 @@
+{
+  "skills": {
+    "fbs_bookwriter": {
+      "type": "system",
+      "version": 1,
+      "sha256": "da13f5db6eff9c0fda94adec0dab3da95c55d3959a016853202997367cdb7faa",
+      "installed_at": "2026-05-03T09:50:26+08:00"
+    },
+    "persona-switch": {
+      "type": "system",
+      "version": 6,
+      "sha256": "06f00020a4f45aa16da56bd28ecd37c1e9971d04788ebbf50e63aef883b6f479",
+      "installed_at": "2026-05-03T09:50:26+08:00"
+    }
+  },
+  "last_sync": "2026-05-06T23:45:11+08:00"
+}

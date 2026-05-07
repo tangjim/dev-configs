@@ -1,0 +1,15 @@
+{
+  "analyzedAt": "2026-05-03T08:48:25.536Z",
+  "durationMs": 1713,
+  "agents": [
+    {
+      "agentId": "main",
+      "totalSessions": 3,
+      "sessionsWithSkills": 1,
+      "skillCounts": {
+        "qclaw-env": 1
+      }
+    }
+  ],
+  "parseErrors": 0
+}

@@ -1,0 +1,113 @@
+{
+  "928096cded3daa25a5f07d433ff7c799de5d7f507b12c8527bc23006bf83885c": {
+    "deviceId": "928096cded3daa25a5f07d433ff7c799de5d7f507b12c8527bc23006bf83885c",
+    "publicKey": "Fi8_Q0mhwnOkCkqZ9c9_TI4o5XqTRM8BXyfcAbuPE6U",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "c5BRfIMVvk6FnMkYh0GHcISRw0uDZFsXIMrHneKvar8",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1777773044818,
+        "lastUsedAtMs": 1777995933859
+      }
+    },
+    "createdAtMs": 1777773044818,
+    "approvedAtMs": 1777773044818
+  },
+  "ffd36100e355cac4208b9a31763158ecaf4c6b1d5698afd3c3bb734e09573f6a": {
+    "deviceId": "ffd36100e355cac4208b9a31763158ecaf4c6b1d5698afd3c3bb734e09573f6a",
+    "publicKey": "AZQCirNQXiqmNrJfrpkZhMqCHKP0LBRo8AhMzxEuV-s",
+    "platform": "win32",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing",
+      "operator.talk.secrets"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing",
+      "operator.talk.secrets"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "p3MlVxj7Rk2zOv1OxihZzl8Lw3E5e1DXWdXWxIjAwLY",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "createdAtMs": 1777773047086
+      }
+    },
+    "createdAtMs": 1777773047086,
+    "approvedAtMs": 1777773047086
+  },
+  "9a98073c1f5876cfc2a2664d0b18cace782fe61cd9ce7b6d5790e3f233f195ad": {
+    "deviceId": "9a98073c1f5876cfc2a2664d0b18cace782fe61cd9ce7b6d5790e3f233f195ad",
+    "publicKey": "th_oy-dczYO4TWas912iOwUJ0oXbhV2yqazIls-Hhic",
+    "platform": "win32",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read"
+    ],
+    "approvedScopes": [
+      "operator.read"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "0-hF-Iu-ov96ldwDz_-h8esCzQER5dCzaSFpqF0IG44",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "createdAtMs": 1777774254603
+      }
+    },
+    "createdAtMs": 1777774254603,
+    "approvedAtMs": 1777774254603
+  }
+}
